@@ -38,7 +38,7 @@ export const profile = {
   fullName: 'Douglas Israel Pfeiffer Serafim',
   role: 'Full-Stack Developer',
   specialization: 'LLM Agent Specialist (em formação)',
-  location: 'Garopaba – SC, Brasil',
+  location: 'Florianópolis – SC, Brasil',
   email: 'douglas17_serafim@hotmail.com',
   tagline: 'Building products that scale.',
   intro: [
@@ -159,6 +159,22 @@ export const projects: Project[] = [
     url: 'https://lua-prospect-nu.vercel.app/',
     status: 'em desenvolvimento',
   },
+  {
+    name: 'Negociador',
+    tagline: 'Operações automatizadas em cripto e ações com agentes',
+    description:
+      'Plataforma de operações automatizadas com uma equipe de agentes determinísticos, paper trading, risk kernel, dashboard em tempo real e integração Binance Spot. Em desenvolvimento, sem ordens reais.',
+    highlights: [
+      '9 agentes determinísticos (scanner, safety, sizer, risk, executor, etc.)',
+      'Paper trading com dados reais, VWAP, taxas e slippage',
+      'Risk kernel com veto absoluto e 11 códigos de rejeição',
+      'Dashboard com auth/2FA, kill switch e relatórios',
+      '718 testes automatizados (573 backend + 145 web)',
+    ],
+    tech: ['TypeScript', 'Node.js', 'Express', 'React', 'Vite', 'PostgreSQL', 'Prisma', 'Socket.IO', 'Docker', 'Binance API'],
+    url: 'https://negociador.reparadone.com',
+    status: 'em desenvolvimento',
+  },
 ]
 
 export const experiences: Experience[] = [
@@ -166,7 +182,7 @@ export const experiences: Experience[] = [
     role: 'Analista de Implantação Pleno',
     company: 'Ligo (Code7)',
     period: '2024 – atual',
-    location: 'Garopaba – SC',
+    location: 'Florianópolis – SC',
     description:
       'Atuação como Analista de Implantação Pleno, com foco em ambientes Linux críticos em produção.',
     highlights: [
@@ -181,7 +197,7 @@ export const experiences: Experience[] = [
     role: 'Analista de Implantação Pleno',
     company: 'Code7',
     period: '2021 – 2024',
-    location: 'Garopaba – SC',
+    location: 'Florianópolis – SC',
     description:
       'Implantação e administração de servidores, automação de rotinas operacionais e suporte técnico avançado.',
     highlights: [
