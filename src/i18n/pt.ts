@@ -45,13 +45,13 @@ export const pt: Dict = {
     paragraphs: [
       'Sou Douglas Israel Pfeiffer Serafim, desenvolvedor full-stack com mais de 4 anos de experiência construindo sistemas de ponta a ponta. Trabalho com Node.js, React, Python e PostgreSQL, e tenho forte background em infraestrutura Linux, Docker e automação.',
       'Nos últimos anos venho me especializando em Engenharia de Agentes de LLM: uso orquestração multi-agente, MCP (Model Context Protocol), RAG e memória persistente para desenvolver software com mais velocidade e qualidade. Não uso IA como assistente — uso como parte da engenharia.',
-      'Meus projetos atuais são SaaS reais em pré-produção, com arquitetura multi-tenant, integrações de pagamento, WhatsApp e geolocalização. Estou em Garopaba (SC) e aberto a oportunidades remotas.',
+      'Meus projetos atuais são SaaS reais em pré-produção, com arquitetura multi-tenant, integrações de pagamento, WhatsApp e geolocalização. Estou em Florianópolis (SC) e aberto a oportunidades remotas.',
     ],
     status: 'Disponível para novas oportunidades',
     workLabel: 'Trabalho',
     workValue: 'Ligo · Code7 · iBridge',
     locationLabel: 'Localização',
-    locationValue: 'Garopaba, SC — Brasil',
+    locationValue: 'Florianópolis, SC — Brasil',
     emailLabel: 'E-mail',
     emailValue: 'douglas.israel.pfeiffers@gmail.com',
   },
@@ -163,6 +163,22 @@ export const pt: Dict = {
         url: 'https://dips.reparadone.com',
         status: 'in-production',
       },
+      {
+        name: 'Negociador',
+        tagline: 'Operações automatizadas em cripto e ações',
+        description:
+          'Plataforma de operações automatizadas com uma equipe de agentes determinísticos, paper trading, risk kernel, dashboard em tempo real e integração Binance Spot. Em desenvolvimento, sem ordens reais.',
+        highlights: [
+          '9 agentes determinísticos (scanner, safety, sizer, risk, executor, etc.)',
+          'Paper trading com dados reais, VWAP, taxas e slippage',
+          'Risk kernel com veto absoluto e 11 códigos de rejeição',
+          'Dashboard com auth/2FA, kill switch e relatórios',
+          '718 testes automatizados (573 backend + 145 web)',
+        ],
+        tech: ['TypeScript', 'Node.js', 'Express', 'React', 'Vite', 'PostgreSQL', 'Prisma', 'Socket.IO', 'Docker', 'Binance API'],
+        url: 'https://negociador.reparadone.com',
+        status: 'in-development',
+      },
     ],
   },
 
@@ -191,7 +207,7 @@ export const pt: Dict = {
         role: 'Analista de TI / Infraestrutura',
         company: 'iBridge',
         period: '2021 — 2022',
-        location: 'Garopaba, SC',
+        location: 'Florianópolis, SC',
         description:
           'Suporte e administração de infraestrutura Linux, redes e serviços corporativos.',
         highlights: ['Linux', 'Redes', 'Suporte a usuários'],
@@ -244,7 +260,7 @@ export const pt: Dict = {
     back: 'Voltar',
     print: 'Exportar para PDF',
     contact: {
-      location: 'Garopaba – SC',
+      location: 'Florianópolis – SC',
       phone: '(48) 99656-5947',
       email: 'douglas17_serafim@hotmail.com',
     },
@@ -356,6 +372,14 @@ export const pt: Dict = {
           'Plataforma B2B de prospecção com WhatsApp via QR Code, integração Google Calendar e automações para leads qualificados. Foco em empresas que buscam escalar vendas sem aumentar equipe comercial.',
         tech: 'React Native • Expo • WhatsApp QR Code • Google Calendar API',
         url: 'https://lua-prospect-nu.vercel.app',
+      },
+      {
+        name: 'Negociador',
+        meta: 'negociador.reparadone.com • Operações automatizadas',
+        description:
+          'Plataforma de operações automatizadas em cripto e ações com agentes determinísticos, paper trading, risk kernel e dashboard em tempo real. Em desenvolvimento; sem ordens reais.',
+        tech: 'TypeScript • Node.js • React • PostgreSQL • Prisma • Binance API',
+        url: 'https://negociador.reparadone.com',
       },
     ],
     visit: 'Visitar Site',
